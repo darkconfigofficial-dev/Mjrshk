@@ -42,7 +42,7 @@ def keep_alive():
 
 # --- Configuration ---
 TOKEN = os.environ.get("BOT_TOKEN", "PASTE_YOUR_BOT_TOKEN_HERE").strip()  # Paste a fresh BotFather token here, or set BOT_TOKEN in hosting environment
-OWNER_ID = 8962926223 # ADD YOUR USER ID 
+OWNER_ID = 8741567681 # ADD YOUR USER ID 
 ADMIN_ID = 8707604417  # DON'T REPLACE IF REPLACE THEN BOT NOT WORKING 
 YOUR_USERNAME = '@FuckYouMySon' # ADD YOUR USERNAME 
 UPDATE_CHANNEL = '@H' # ADD YOUR YOU CHANNEL USERNAME 
